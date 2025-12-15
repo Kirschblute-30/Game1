@@ -1,0 +1,56 @@
+body {
+  margin: 0;
+  background: url("assets/bg.png") no-repeat center center fixed;
+  background-size: cover;
+  color: #fff;
+  font-family: 'Press Start 2P', monospace;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+
+#menuBox {
+  text-align: center;
+  position: relative
+}
+
+/* Sprite styling */
+#menuSprite {
+  width: 350px;
+  height: 350px;
+  image-rendering: pixelated;
+  position: absolute;
+  top: -120px; /* adjust vertical position */
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 0; /* behind other elements */
+}
+
+h1 {
+  font-size: 64px;
+  margin-bottom: 40px;
+  position: relative;
+  z-index: 1;
+
+  color: #fff;                  /* fill color */
+  -webkit-text-stroke: 2px #000; /* black stroke, 3px thick */
+}
+
+.menu-btn {
+  border: 3px solid #fff;
+  padding: 15px;
+  margin: 15px 0;
+  cursor: pointer;
+  transition: background 0.15s;
+  user-select: none;
+  text-align: center;
+}
+
+.menu-btn:hover {
+  background: #fff;
+  color: #111;
+}
